@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cerium (Ce - 58) | Khám Phá Nguyên Tố Đất Hiếm Dồi Dào Nhất</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        lab: {
+                            950: '#05080f',
+                            900: '#0b1120',
+                            800: '#131d33',
+                            700: '#1d2d4f',
+                        },
+                        ceamber: {
+                            300: '#fcd34d',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        },
+                        cebronze: {
+                            300: '#fdba74',
+                            400: '#fb923c',
+                            500: '#ea580c',
+                        },
+                        cespectral: {
+                            300: '#7dd3fc',
+                            400: '#38bdf8',
+                            500: '#0ea5e9',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #05080f;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        /* Lưới nền phòng thí nghiệm công nghệ cao */
+        .lab-grid {
+            background-size: 40px 40px;
+            background-image:
+                linear-gradient(to right, rgba(251, 191, 36, 0.035) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(56, 189, 248, 0.035) 1px, transparent 1px);
+        }
+
+        /* Hiệu ứng phát sáng thẻ nguyên tố Cerium */
+        .ce-card-glow {
+            box-shadow: 0 0 50px rgba(245, 158, 11, 0.22), inset 0 0 28px rgba(56, 189, 248, 0.1);
+            background: linear-gradient(145deg, rgba(19, 29, 51, 0.92), rgba(5, 8, 15, 0.97));
+        }
+
+        .ce-card-glow:hover {
+            box-shadow: 0 0 70px rgba(251, 191, 36, 0.38), inset 0 0 34px rgba(251, 146, 60, 0.16);
+        }
+
+        /* Thanh trượt tùy chỉnh */
+        input[type=range] {
+            -webkit-appearance: none;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background: #fbbf24;
+            cursor: pointer;
+            margin-top: -7px;
+            box-shadow: 0 0 12px rgba(251, 191, 36, 0.85);
+            border: 2px solid #05080f;
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 6px;
+            cursor: pointer;
+            background: #1d2d4f;
+            border-radius: 999px;
+        }
+    </style>
+</head>
+<body class="lab-grid antialiased selection:bg-ceamber-400 selection:text-lab-950">
+
+    <!-- Thanh điều hướng cố định -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-lab-950/85 border-b border-lab-700/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-3">
+                    <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-ceamber-300 via-cebronze-400 to-cespectral-400 flex items-center justify-center text-lab-950 font-extrabold font-mono text-lg shadow-lg shadow-ceamber-500/25">
+                        Ce
+                    </div>
+                    <div>
+                        <span class="font-bold text-white tracking-wide">CERIUM</span>
+                        <span class="text-xs font-mono text-ceamber-400 ml-1.5 px-1.5 py-0.5 rounded bg-ceamber-500/10 border border-ceamber-500/30">Z = 58</span>
+                    </div>
+                </div>
+
+                <!-- Menu điều hướng -->
+                <nav class="hidden md:flex space-x-6 text-sm font-medium text-slate-300">
+                    <a href="#atom-model" class="hover:text-ceamber-400 transition-colors">Nguyên tử 58e⁻</a>
+                    <a href="#properties" class="hover:text-ceamber-400 transition-colors">Thông số & Chuyển pha</a>
+                    <a href="#ce-lab" class="hover:text-ceamber-400 transition-colors">Phòng thí nghiệm</a>
+                    <a href="#applications" class="hover:text-ceamber-400 transition-colors">Ứng dụng & Lịch sử</a>
+                </nav>
+
+                <!-- Nút hành động nhanh -->
+                <a href="#ce-lab" class="px-3.5 py-2 rounded-lg bg-ceamber-500/15 hover:bg-ceamber-500/25 text-ceamber-300 border border-ceamber-500/40 text-xs sm:text-sm font-semibold transition-all flex items-center gap-2">
+                    <i class="fa-solid fa-fire-flame-curved"></i>
+                    <span>Thí nghiệm Ce</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. HERO BANNER & Ô NGUYÊN TỐ TUẦN HOÀN Ce (58) -->
+    <section class="relative pt-12 pb-20 lg:pt-20 lg:pb-28 overflow-hidden">
+        <!-- Hào quang trang trí -->
+        <div class="absolute top-12 left-1/4 w-96 h-96 bg-ceamber-500/12 rounded-full blur-[130px] pointer-events-none"></div>
+        <div class="absolute bottom-10 right-1/4 w-96 h-96 bg-cespectral-500/12 rounded-full blur-[130px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+                <!-- Cột giới thiệu -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-lab-800/90 border border-ceamber-400/35 text-ceamber-300 text-xs font-mono uppercase tracking-wider">
+                        <span class="w-2 h-2 rounded-full bg-ceamber-400 animate-ping"></span>
+                        Nhóm Lanthanide (Đất hiếm) • Chu kỳ 6 • Khối f
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                        Nguyên tố <span class="text-transparent bg-clip-text bg-gradient-to-r from-ceamber-200 via-cebronze-400 to-cespectral-300">Cerium</span>
+                        <span class="block text-2xl sm:text-3xl font-semibold text-slate-300 mt-2">
+                            Nguyên tố đất hiếm dồi dào nhất & khả năng chuyển hóa +3 / +4
+                        </span>
+                    </h1>
+
+                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        <strong class="text-white">Cerium (Xeri)</strong> là nguyên tố dồi dào nhất trong nhóm Lanthanide, chiếm khoảng <strong class="text-ceamber-300">0.0046% khối lượng vỏ Trái Đất</strong> (nhiều hơn cả đồng). Với cấu hình electron <span class="font-mono text-cespectral-300">[Xe] 4f¹ 5d¹ 6s²</span>, Cerium nổi bật nhờ dễ dàng chuyển đổi giữa hai trạng thái oxi hóa <strong class="text-ceamber-400">+3</strong> và <strong class="text-cebronze-400">+4</strong>, tạo nên sức mạnh xúc tác, đánh bóng kính quang học và phát tia lửa ma sát đặc sắc.
+                    </p>
+
+                    <!-- Các huy hiệu đặc trưng -->
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-2.5 pt-1">
+                        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-lab-900 border border-ceamber-400/40 text-ceamber-300 text-xs sm:text-sm font-medium">
+                            <i class="fa-solid fa-earth-asia text-ceamber-400"></i>
+                            Đất hiếm dồi dào nhất (~0.0046% vỏ Trái Đất)
+                        </span>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-lab-900 border border-cebronze-400/45 text-cebronze-300 text-xs sm:text-sm font-medium">
+                            <i class="fa-solid fa-fire text-cebronze-400"></i>
+                            Đá lửa Ferrocerium phát tia lửa mạnh
+                        </span>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-lab-900 border border-cespectral-400/40 text-cespectral-300 text-xs sm:text-sm font-medium">
+                            <i class="fa-solid fa-shuffle text-cespectral-400"></i>
+                            Trạng thái +3 & +4 linh hoạt
+                        </span>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-lab-900 border border-slate-500/40 text-slate-200 text-xs sm:text-sm font-medium">
+                            <i class="fa-solid fa-gem text-ceamber-300"></i>
+                            Đánh bóng kính quang học (CeO₂)
+                        </span>
+                    </div>
+
+                    <!-- Nút điều hướng hành động -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#atom-model" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-ceamber-400 to-cebronze-500 hover:from-ceamber-300 hover:to-cebronze-400 text-lab-950 font-bold shadow-lg shadow-ceamber-500/25 transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-atom"></i>
+                            Khám phá nguyên tử 58e⁻
+                        </a>
+                        <a href="#ce-lab" class="px-6 py-3.5 rounded-xl bg-lab-800 hover:bg-lab-700 text-white font-semibold border border-lab-700 transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-flask-vial text-cespectral-400"></i>
+                            Vào phòng thí nghiệm
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Ô nguyên tố tuần hoàn Ce (58) -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-76 sm:w-84 rounded-3xl p-6 border-2 border-ceamber-400/60 ce-card-glow transition-all duration-500 animate-float">
+                        <!-- Hàng trên: Số hiệu & Phân bố electron 6 lớp -->
+                        <div class="flex justify-between items-start font-mono">
+                            <div>
+                                <span class="text-4xl font-extrabold text-ceamber-400">58</span>
+                                <span class="block text-xs text-slate-400 mt-1">Lanthanide • Chu kỳ 6</span>
+                            </div>
+                            <div class="text-right text-xs text-slate-300 leading-tight bg-lab-950/75 px-2.5 py-1.5 rounded-xl border border-lab-700">
+                                <div>2</div>
+                                <div>8</div>
+                                <div>18</div>
+                                <div class="text-cespectral-300 font-bold">19 <span class="text-[10px] font-normal">(4f¹)</span></div>
+                                <div class="text-ceamber-300 font-bold">9 <span class="text-[10px] font-normal">(5d¹)</span></div>
+                                <div class="text-cebronze-300 font-bold">2 <span class="text-[10px] font-normal">(6s²)</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Ký hiệu hóa học Ce -->
+                        <div class="my-5 text-center relative">
+                            <div class="absolute inset-0 bg-ceamber-400/15 blur-2xl rounded-full"></div>
+                            <div class="relative text-8xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-white via-ceamber-200 to-cebronze-400 drop-shadow">
+                                Ce
+                            </div>
+                            <div class="mt-2 text-2xl font-bold text-white tracking-wide">Xeri / Cerium</div>
+                            <div class="text-xs font-mono text-cespectral-300 mt-1">Kim loại đất hiếm • Khối f</div>
+                        </div>
+
+                        <!-- Nguyên tử khối & Cấu hình electron -->
+                        <div class="pt-4 border-t border-lab-700/80 flex justify-between items-center font-mono text-sm">
+                            <div>
+                                <span class="text-slate-400 text-xs block">Nguyên tử lượng</span>
+                                <span class="text-white font-bold text-base">140.116 u</span>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-slate-400 text-xs block">Cấu hình e⁻</span>
+                                <span class="text-ceamber-300 font-bold">[Xe] 4f¹ 5d¹ 6s²</span>
+                            </div>
+                        </div>
+
+                        <!-- Số oxi hóa +3 và +4 -->
+                        <div class="mt-4 p-3 rounded-xl bg-lab-950/85 border border-lab-700 flex items-center justify-between text-xs font-mono">
+                            <span class="text-slate-400">Số oxi hóa đặc trưng:</span>
+                            <span class="px-2.5 py-0.5 rounded bg-ceamber-500/20 text-ceamber-300 border border-ceamber-400/40 font-bold">+3 & +4 (Ce³⁺ / Ce⁴⁺)</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. MÔ HÌNH NGUYÊN TỬ 2D CANVAS TƯƠNG TÁC (58e⁻) -->
+    <section id="atom-model" class="py-16 border-t border-lab-800/80 bg-lab-900/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-mono uppercase tracking-widest text-cespectral-400">Mô phỏng quỹ đạo Bohr 2D</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Cấu Trúc Nguyên Tử Cerium (58e⁻)</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">
+                    Hạt nhân đồng vị phổ biến <span class="font-mono text-ceamber-300">¹⁴⁰Ce</span> có <strong class="text-ceamber-400">58 proton</strong> và <strong class="text-slate-200">82 neutron</strong> dao động nhiệt ở trung tâm, bao quanh bởi 6 lớp vỏ (<span class="font-mono text-ceamber-300">K:2, L:8, M:18, N:19, O:9, P:2</span>). Hãy thử ion hóa sang <strong class="text-ceamber-300">Ce³⁺</strong> (tách 3e⁻) hoặc <strong class="text-cebronze-300">Ce⁴⁺</strong> (tách cả 4e⁻ hóa trị <span class="font-mono">4f¹ 5d¹ 6s²</span>).
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-lab-950/90 border border-lab-700/70 rounded-3xl p-4 sm:p-8 shadow-2xl">
+
+                <!-- Khung Canvas mô hình nguyên tử -->
+                <div class="lg:col-span-8 relative rounded-2xl bg-lab-900/85 border border-lab-800 overflow-hidden flex items-center justify-center" style="min-height: 460px;">
+                    <canvas id="atomCanvas" class="w-full h-full block"></canvas>
+
+                    <!-- Thông tin hạt nhân & trạng thái hiện tại -->
+                    <div class="absolute top-3 left-3 bg-lab-950/85 backdrop-blur px-3.5 py-2 rounded-xl border border-lab-700 text-xs font-mono space-y-1">
+                        <div class="text-slate-300">Hạt nhân: <span class="text-ceamber-400 font-bold">58p⁺</span> • <span class="text-slate-200 font-bold">82n⁰</span> <span class="text-slate-400">(¹⁴⁰Ce)</span></div>
+                        <div id="atomStateBadge" class="text-ceamber-300 font-bold">Trạng thái: Trung hòa Ce⁰ (58e⁻ • [Xe] 4f¹ 5d¹ 6s²)</div>
+                    </div>
+
+                    <!-- Chú thích màu hạt -->
+                    <div class="absolute bottom-3 left-3 bg-lab-950/80 backdrop-blur px-3 py-1.5 rounded-lg border border-lab-800 text-xs font-mono flex flex-wrap gap-3">
+                        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-ceamber-400 inline-block"></span>Proton (58) & e⁻ 5d¹</span>
+                        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-slate-300 inline-block"></span>Neutron (82)</span>
+                        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-cespectral-400 inline-block"></span>e⁻ 4f¹</span>
+                        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-cebronze-400 inline-block"></span>e⁻ 6s²</span>
+                    </div>
+                </div>
+
+                <!-- Bảng điều khiển tương tác -->
+                <div class="lg:col-span-4 space-y-5">
+                    <div class="p-5 rounded-2xl bg-lab-900 border border-lab-800 space-y-4">
+                        <h3 class="font-bold text-white flex items-center gap-2 text-lg">
+                            <i class="fa-solid fa-sliders text-ceamber-400"></i>
+                            Điều khiển mô hình nguyên tử
+                        </h3>
+
+                        <!-- Chọn trạng thái oxi hóa: Ce0, Ce3+, Ce4+ -->
+                        <div class="space-y-1.5">
+                            <div class="text-xs font-mono text-slate-400 uppercase">Trạng thái nguyên tử & Ion hóa</div>
+                            <div class="grid grid-cols-3 gap-2">
+                                <button id="stateCe0Btn" onclick="setAtomOxState('CE0')" class="py-2 px-2 rounded-xl bg-ceamber-400 text-lab-950 font-extrabold text-xs transition">
+                                    Ce⁰ (58e⁻)
+                                </button>
+                                <button id="stateCe3Btn" onclick="setAtomOxState('CE3')" class="py-2 px-2 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs transition">
+                                    Ce³⁺ (55e⁻)
+                                </button>
+                                <button id="stateCe4Btn" onclick="setAtomOxState('CE4')" class="py-2 px-2 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs transition">
+                                    Ce⁴⁺ (54e⁻)
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Nút nổi bật nhóm e hóa trị & Ẩn/hiện nhãn/quỹ đạo -->
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <button id="highlightValenceBtn" class="py-2.5 px-3 rounded-xl bg-ceamber-500/15 hover:bg-ceamber-500/25 text-ceamber-300 border border-ceamber-400/45 font-semibold text-xs transition flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-sparkles"></i>
+                                <span id="highlightValenceLabel">Soi e⁻ hóa trị</span>
+                            </button>
+                            <button id="toggleLabelsBtn" class="py-2.5 px-3 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-600 font-semibold text-xs transition flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-eye text-cespectral-400"></i>
+                                <span id="toggleLabelsLabel">Ẩn nhãn/quỹ đạo</span>
+                            </button>
+                        </div>
+
+                        <!-- Nút Tạm dừng / Tiếp tục -->
+                        <button id="toggleAtomBtn" class="w-full py-2.5 px-4 rounded-xl bg-slate-200 hover:bg-white text-lab-950 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-pause" id="toggleAtomIcon"></i>
+                            <span id="toggleAtomText">Tạm dừng quỹ đạo</span>
+                        </button>
+
+                        <!-- Thanh trượt điều chỉnh tốc độ quay electron -->
+                        <div class="pt-1">
+                            <div class="flex justify-between text-xs font-mono mb-2">
+                                <span class="text-slate-400">Tốc độ quay electron</span>
+                                <span id="atomSpeedVal" class="text-ceamber-400 font-bold">1.0x</span>
+                            </div>
+                            <input type="range" id="atomSpeedSlider" min="0.1" max="3.0" step="0.1" value="1.0" class="w-full">
+                        </div>
+                    </div>
+
+                    <!-- Bảng phân bố lớp vỏ & số lượng electron cập nhật theo thời gian thực -->
+                    <div class="p-5 rounded-2xl bg-lab-900 border border-lab-800">
+                        <div class="flex justify-between items-center mb-3">
+                            <h4 class="text-xs font-mono uppercase text-slate-400">Phân bố theo 6 lớp vỏ</h4>
+                            <span id="liveElectronCountText" class="text-xs font-mono font-bold text-ceamber-400">Tổng: 58e⁻</span>
+                        </div>
+                        <div class="grid grid-cols-6 gap-1.5 text-center font-mono text-xs">
+                            <div class="p-2 rounded-lg bg-lab-800 border border-lab-700">
+                                <div class="text-slate-400">K</div>
+                                <div class="text-white font-bold text-sm mt-0.5">2</div>
+                            </div>
+                            <div class="p-2 rounded-lg bg-lab-800 border border-lab-700">
+                                <div class="text-slate-400">L</div>
+                                <div class="text-white font-bold text-sm mt-0.5">8</div>
+                            </div>
+                            <div class="p-2 rounded-lg bg-lab-800 border border-lab-700">
+                                <div class="text-slate-400">M</div>
+                                <div class="text-white font-bold text-sm mt-0.5">18</div>
+                            </div>
+                            <div id="shellNBox" class="p-2 rounded-lg bg-cespectral-500/20 border border-cespectral-400 transition-all">
+                                <div class="text-cespectral-300">N</div>
+                                <div id="shellNCount" class="text-cespectral-300 font-bold text-sm mt-0.5">19</div>
+                            </div>
+                            <div id="shellOBox" class="p-2 rounded-lg bg-ceamber-500/20 border border-ceamber-400 transition-all">
+                                <div class="text-ceamber-300">O</div>
+                                <div id="shellOCount" class="text-ceamber-300 font-bold text-sm mt-0.5">9</div>
+                            </div>
+                            <div id="shellPBox" class="p-2 rounded-lg bg-cebronze-500/20 border border-cebronze-400 transition-all">
+                                <div class="text-cebronze-300">P</div>
+                                <div id="shellPCount" class="text-cebronze-300 font-bold text-sm mt-0.5">2</div>
+                            </div>
+                        </div>
+                        <p id="atomStateExplanation" class="text-xs text-slate-400 mt-3 leading-relaxed">
+                            <i class="fa-solid fa-circle-info text-ceamber-400 mr-1"></i>
+                            Trạng thái <strong>Ce⁰</strong> có 58e⁻ ([Xe] 4f¹ 5d¹ 6s²). Khi chuyển sang <strong>Ce⁴⁺</strong>, cả 4 electron hóa trị tách ra để lại lõi khí hiếm <strong>[Xe]</strong> bền vững.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. THÔNG SỐ VẬT LÝ & BUỒNG CHUYỂN PHA NHIỆT ĐỘ (-200°C ĐẾN 3800°C) -->
+    <section id="properties" class="py-16 border-t border-lab-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-mono uppercase tracking-widest text-ceamber-400">Nhiệt động lực học & Tinh thể học</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Thông Số Khoa Học & Buồng Chuyển Pha</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">
+                    Cerium ở nhiệt độ phòng kết tinh theo mạng <strong class="text-cespectral-300">lập phương tâm mặt (FCC - γ-Ce)</strong> có màu xám bạc và nổi tiếng với hiện tượng chuyển thù hình kỳ thú dưới áp suất hoặc nhiệt độ thấp (như pha α-Ce sụp đổ thể tích do chuyển dịch electron <span class="font-mono text-ceamber-300">4f → 5d</span>).
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+                <!-- Bảng thông số chuẩn -->
+                <div class="lg:col-span-6 bg-lab-900/90 border border-lab-700/70 rounded-3xl p-6 shadow-xl">
+                    <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-table-list text-ceamber-400"></i>
+                        Bảng Thông Số Vật Lý & Hóa Học Chuẩn
+                    </h3>
+                    <div class="divide-y divide-lab-800 text-sm">
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Số hiệu nguyên tử</span>
+                            <span class="font-mono font-bold text-ceamber-400">58 (Ce)</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Nguyên tử lượng chuẩn</span>
+                            <span class="font-mono font-bold text-white">140.116 u</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Nhiệt độ nóng chảy</span>
+                            <span class="font-mono font-bold text-ceamber-300">798 °C (1071 K)</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Nhiệt độ sôi</span>
+                            <span class="font-mono font-bold text-cespectral-300">3443 °C (3716 K)</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Khối lượng riêng (ở 20°C)</span>
+                            <span class="font-mono font-bold text-white">6.77 g/cm³</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Độ âm điện (Thang Pauling)</span>
+                            <span class="font-mono font-bold text-white">1.12</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Cấu trúc tinh thể (nhiệt độ thường)</span>
+                            <span class="font-mono font-bold text-cespectral-300 text-right">Lập phương tâm mặt (FCC)</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Trạng thái oxi hóa phổ biến</span>
+                            <span class="font-mono font-bold text-cebronze-300">+3 và +4</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Buồng mô phỏng chuyển pha theo nhiệt độ (-200°C -> 3800°C) -->
+                <div class="lg:col-span-6 bg-lab-900/90 border border-lab-700/70 rounded-3xl p-6 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex flex-wrap justify-between items-center gap-2 mb-4">
+                            <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                                <i class="fa-solid fa-temperature-high text-cebronze-400"></i>
+                                Buồng Chuyển Pha Nhiệt Độ (-200°C → 3800°C)
+                            </h3>
+                            <span id="phaseBadge" class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-slate-300/15 text-slate-200 border border-slate-300/40">
+                                THỂ RẮN (MẠNG FCC ÁNH XÁM BẠC)
+                            </span>
+                        </div>
+
+                        <!-- Canvas hạt phân tử -->
+                        <div class="relative rounded-2xl bg-lab-950 border border-lab-800 overflow-hidden mb-5" style="height: 265px;">
+                            <canvas id="phaseCanvas" class="w-full h-full block"></canvas>
+                            <div id="phaseDescOverlay" class="absolute bottom-3 left-3 right-3 bg-lab-900/90 backdrop-blur px-3 py-2 rounded-xl border border-lab-700 text-xs text-slate-300">
+                                Ở 25°C, các nguyên tử Cerium sắp xếp theo mạng tinh thể lập phương tâm mặt (FCC) ánh xám bạc đặc trưng.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Thanh trượt nhiệt độ (-200°C đến 3800°C) -->
+                    <div class="space-y-4 bg-lab-950/75 p-4 rounded-2xl border border-lab-800">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-mono text-slate-400 uppercase">Điều chỉnh nhiệt độ</span>
+                            <div class="font-mono text-xl font-extrabold text-ceamber-400">
+                                <span id="tempDisplay">25</span> °C <span class="text-xs text-slate-400 font-normal">(<span id="kelvinDisplay">298</span> K)</span>
+                            </div>
+                        </div>
+
+                        <input type="range" id="tempSlider" min="-200" max="3800" step="5" value="25" class="w-full">
+
+                        <!-- 4 nút chọn nhanh: -200°C, 25°C, 798°C Nóng chảy, 3443°C Sôi -->
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-1">
+                            <button onclick="setTemp(-200)" class="py-1.5 px-2 rounded-lg bg-cespectral-500/15 hover:bg-cespectral-500/25 text-xs font-mono text-cespectral-300 border border-cespectral-500/35 transition">
+                                -200°C (Lạnh sâu)
+                            </button>
+                            <button onclick="setTemp(25)" class="py-1.5 px-2 rounded-lg bg-lab-800 hover:bg-lab-700 text-xs font-mono text-slate-200 border border-lab-700 transition">
+                                25°C (Phòng)
+                            </button>
+                            <button onclick="setTemp(798)" class="py-1.5 px-2 rounded-lg bg-ceamber-500/15 hover:bg-ceamber-500/25 text-xs font-mono text-ceamber-300 border border-ceamber-500/35 transition">
+                                798°C (Nóng chảy)
+                            </button>
+                            <button onclick="setTemp(3443)" class="py-1.5 px-2 rounded-lg bg-cebronze-500/15 hover:bg-cebronze-500/25 text-xs font-mono text-cebronze-300 border border-cebronze-500/35 transition">
+                                3443°C (Sôi)
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PHÒNG THÍ NGHIỆM TƯƠNG TÁC 3 CHẾ ĐỘ ĐẶC TRƯNG CỦA CERIUM -->
+    <section id="ce-lab" class="py-16 border-t border-lab-800/80 bg-lab-900/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-mono uppercase tracking-widest text-ceamber-400">Phòng thí nghiệm tương tác 3 chế độ</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Khám Phá Đặc Tính Hóa Học & Vật Liệu Của Cerium</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">
+                    Thử nghiệm trực tiếp 3 tính chất nổi bật nhất của Cerium: tia lửa ma sát của hợp kim <strong class="text-cebronze-300">Ferrocerium</strong>, khả năng trao đổi oxy thuận nghịch giữa <strong class="text-ceamber-300">CeO₂ và Ce₂O₃</strong>, cùng khả năng đánh bóng kính quang học và chắn tia UV của <strong class="text-cespectral-300">CeO₂</strong>.
+                </p>
+            </div>
+
+            <div class="bg-lab-950 border border-lab-700/80 rounded-3xl p-4 sm:p-8 shadow-2xl space-y-6">
+
+                <!-- 3 nút chuyển chế độ thí nghiệm -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                    <button id="labBtn1" onclick="selectCeLabMode(1)" class="py-3 px-4 rounded-xl bg-ceamber-400 text-lab-950 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-ceamber-500/20">
+                        <i class="fa-solid fa-fire-flame-curved"></i>
+                        <span>1. Đá lửa Ferrocerium & Tia lửa ma sát</span>
+                    </button>
+                    <button id="labBtn2" onclick="selectCeLabMode(2)" class="py-3 px-4 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-arrows-rotate text-ceamber-400"></i>
+                        <span>2. Xúc tác oxi hóa / khử CeO₂ ↔ Ce₂O₃</span>
+                    </button>
+                    <button id="labBtn3" onclick="selectCeLabMode(3)" class="py-3 px-4 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-sun text-cespectral-400"></i>
+                        <span>3. Đánh bóng kính & Thủy tinh chắn UV</span>
+                    </button>
+                </div>
+
+                <!-- Thanh phương trình / Nguyên lý -->
+                <div class="p-4 rounded-2xl bg-lab-900 border border-lab-800 text-center space-y-1">
+                    <div id="ceLabSubtitle" class="text-xs font-mono text-slate-400 uppercase">TÍNH PYROPHORIC CỦA HỢP KIM FERROCERIUM (Ce / Fe)</div>
+                    <div id="ceLabEquation" class="font-mono text-base sm:text-xl font-bold text-white">
+                        <span class="text-cebronze-300">Ma sát cơ học (cạo/quẹt)</span> → <span class="text-ceamber-300">Mảnh vụn Ce nóng đỏ</span> + <span class="text-sky-300">O₂</span> → <span class="text-amber-200">Chùm tia lửa nhiệt độ cao</span>
+                    </div>
+                </div>
+
+                <!-- Khung Canvas mô phỏng phòng thí nghiệm -->
+                <div class="relative rounded-2xl overflow-hidden border border-lab-800 bg-lab-900" style="height: 380px;">
+                    <canvas id="ceLabCanvas" class="w-full h-full block"></canvas>
+
+                    <!-- Trạng thái góc trên trái -->
+                    <div class="absolute top-3 left-3 bg-lab-950/85 backdrop-blur px-3.5 py-2 rounded-xl border border-lab-700 text-xs font-mono space-y-1 max-w-md">
+                        <div>Trạng thái: <span id="ceLabStatus" class="text-ceamber-300 font-bold">Sẵn sàng quẹt đá lửa Ferrocerium</span></div>
+                        <div id="ceLabSubStatus" class="text-slate-300">Nhấn nút quẹt để tạo tia lửa ma sát nhiệt độ cao.</div>
+                    </div>
+
+                    <!-- Khu vực nút điều khiển động theo chế độ -->
+                    <div id="ceLabActions" class="absolute bottom-4 left-1/2 -translate-x-1/2 flex flex-wrap justify-center gap-3 w-full px-4">
+                        <!-- Cập nhật bằng JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Giải thích chi tiết cho từng chế độ -->
+                <div id="ceLabExplanation" class="p-4 rounded-2xl bg-lab-900/80 border border-lab-800 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    <strong class="text-cebronze-300"><i class="fa-solid fa-circle-info mr-1"></i>Giải thích tính pyrophoric:</strong> Khi cọ xát mạnh hợp kim <strong>Ferrocerium</strong> (thường chứa Cerium, Lanthanum, các đất hiếm khác và sắt) với thép nhám, các hạt nhỏ li ti bị tách ra có nhiệt độ bốc cháy thấp và oxi hóa cực nhanh trong không khí, giải phóng chùm tia lửa sáng rực đủ để mồi khí gas hoặc bùi nhùi trong dụng cụ sinh lửa khẩn cấp.
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ỨNG DỤNG CÔNG NGHỆ CAO & LỊCH SỬ KHÁM PHÁ -->
+    <section id="applications" class="py-16 border-t border-lab-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+
+            <!-- Phần 5A: Các thẻ ứng dụng thực tiễn -->
+            <div>
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="text-xs font-mono uppercase tracking-widest text-ceamber-400">Ứng dụng công nghiệp & đời sống</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Vai Trò Thực Tiễn Của Cerium</h2>
+                    <p class="text-slate-400 mt-3 text-sm sm:text-base">
+                        Từ những tia lửa bật lửa quen thuộc đến công nghệ kiểm soát khí thải sạch và quang học chính xác cao.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- 1. Đá lửa Ferrocerium -->
+                    <div class="p-6 rounded-3xl bg-lab-900/90 border border-lab-800 hover:border-cebronze-400/50 transition-all space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-cebronze-500/15 border border-cebronze-400/35 flex items-center justify-center text-cebronze-400 text-xl">
+                            <i class="fa-solid fa-fire"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Đá Lửa Ferrocerium</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Hợp kim <strong>Ferrocerium</strong> giàu Cerium tạo ra tia lửa nhiệt độ cao khi bị ma sát cơ học, được sử dụng rộng rãi trong bật lửa gas, bếp đánh lửa và thanh đánh lửa sinh tồn ngoài trời (ngay cả khi ẩm ướt).
+                        </p>
+                    </div>
+
+                    <!-- 2. Bộ xử lý khí thải ô tô & Xúc tác -->
+                    <div class="p-6 rounded-3xl bg-lab-900/90 border border-lab-800 hover:border-ceamber-400/50 transition-all space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-ceamber-500/15 border border-ceamber-400/35 flex items-center justify-center text-ceamber-400 text-xl">
+                            <i class="fa-solid fa-car"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Bộ Xử Lý Khí Thải Ô Tô & Xúc Tác</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Trong bộ chuyển đổi xúc tác ba chiều (<em>three-way catalytic converter</em>) và lò nướng tự làm sạch, <strong>CeO₂</strong> hoạt động như "bể chứa oxy" nhờ chuyển đổi linh hoạt giữa <span class="font-mono text-ceamber-300">Ce⁴⁺</span> và <span class="font-mono text-cespectral-300">Ce³⁺</span>, giúp oxi hóa CO, hydrocarbon chưa cháy hết và khử NOₓ hiệu quả.
+                        </p>
+                    </div>
+
+                    <!-- 3. Đánh bóng thấu kính, gương & tấm nền hiển thị -->
+                    <div class="p-6 rounded-3xl bg-lab-900/90 border border-lab-800 hover:border-cespectral-400/50 transition-all space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-cespectral-500/15 border border-cespectral-400/35 flex items-center justify-center text-cespectral-400 text-xl">
+                            <i class="fa-solid fa-glasses"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Đánh Bóng Kính, Gương & Tấm Nền Hiển Thị</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Bột mịn <strong>Ceria (CeO₂)</strong> là tác nhân đánh bóng kính quang học hàng đầu cho ống kính máy ảnh, gương thiên văn, kính lọc và tấm nền hiển thị, tạo bề mặt nhẵn mịn với tốc độ mài bóng vượt trội so với nhiều chất mài mòn truyền thống.
+                        </p>
+                    </div>
+
+                    <!-- 4. Thủy tinh chống bức xạ & hấp thụ UV -->
+                    <div class="p-6 rounded-3xl bg-lab-900/90 border border-lab-800 hover:border-amber-300/50 transition-all space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-amber-400/15 border border-amber-300/35 flex items-center justify-center text-amber-300 text-xl">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Thủy Tinh Chống Bức Xạ & Hấp Thụ UV</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Thủy tinh pha tạp Cerium hấp thụ mạnh tia tử ngoại (UV) và ngăn hiện tượng thủy tinh bị hóa nâu/sẫm màu dưới bức xạ ion hóa, được ứng dụng trong kính cửa sổ phòng thí nghiệm hạt nhân và kính bảo vệ quang học.
+                        </p>
+                    </div>
+
+                    <!-- 5. Pin & Hợp kim đặc biệt -->
+                    <div class="p-6 rounded-3xl bg-lab-900/90 border border-lab-800 hover:border-emerald-400/50 transition-all space-y-3 md:col-span-2 lg:col-span-2">
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-400/15 border border-emerald-400/35 flex items-center justify-center text-emerald-400 text-xl">
+                            <i class="fa-solid fa-battery-full"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Pin & Hợp Kim Đặc Biệt</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Cerium và hợp chất của nó tham gia vào các công thức hợp kim đất hiếm (như hợp kim nhôm-cerium chịu nhiệt, phụ gia cải thiện độ bền/độ dẻo hợp kim) cũng như nghiên cứu vật liệu điện cực và chất điện ly cho các hệ thống pin và thiết bị lưu trữ năng lượng tiên tiến.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phần 5B: Lịch sử khám phá năm 1803 & Tinh chế kim loại -->
+            <div class="bg-lab-950 border border-lab-700/80 rounded-3xl p-6 sm:p-10 shadow-2xl space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-ceamber-500/15 border border-ceamber-400/40 text-ceamber-300 font-mono text-xs font-bold">
+                            NĂM 1803 • THỤY ĐIỂN & ĐỨC
+                        </span>
+                        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-2">Lịch Sử Khám Phá & Quá Trình Tinh Chế Cerium</h2>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="p-5 rounded-2xl bg-lab-900 border border-lab-800 space-y-2">
+                        <div class="text-ceamber-400 font-mono text-xs font-bold">BERZELIUS & HISINGER (1803)</div>
+                        <h3 class="text-base font-bold text-white">Phát Hiện Tại Bastnäs, Thụy Điển</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                            <strong>Jöns Jacob Berzelius</strong> và <strong>Wilhelm Hisinger</strong> tách được một oxit mới từ khoáng vật nặng <em>cerite</em> thu thập tại mỏ Bastnäs, nhận ra đây là một nguyên tố hóa học chưa từng được biết tới.
+                        </p>
+                    </div>
+
+                    <div class="p-5 rounded-2xl bg-lab-900 border border-lab-800 space-y-2">
+                        <div class="text-cespectral-400 font-mono text-xs font-bold">KLAPROTH & TIỂU HÀNH TINH CERES</div>
+                        <h3 class="text-base font-bold text-white">Nguồn Gốc Tên Gọi "Cerium"</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                            Độc lập cùng năm 1803, <strong>Martin Heinrich Klaproth</strong> cũng tìm ra nguyên tố này và đặt tên là <strong>cerium</strong> theo tiểu hành tinh <strong>Ceres</strong> (nữ thần nông nghiệp La Mã) vừa được Giuseppe Piazzi phát hiện năm 1801.
+                        </p>
+                    </div>
+
+                    <div class="p-5 rounded-2xl bg-lab-900 border border-ceamber-500/40 space-y-2">
+                        <div class="text-cebronze-300 font-mono text-xs font-bold">TÁCH & TINH CHẾ KIM LOẠI</div>
+                        <h3 class="text-base font-bold text-white">Điện Phân Muối Nóng Chảy</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                            Sau các nỗ lực khử ban đầu (như Hillebrand và Norton năm 1875), Cerium kim loại tinh khiết được điều chế hiệu quả bằng <strong>điện phân nóng chảy muối chloride (CeCl₃)</strong> khan trong môi trường trơ để tránh oxi hóa.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-lab-800 py-8 bg-lab-950 text-center text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto px-4 space-y-1.5">
+            <div class="font-mono text-slate-400">
+                NGUYÊN TỐ HÓA HỌC CERIUM (Ce • Z = 58) — TÀI LIỆU KHOA HỌC TƯƠNG TÁC
+            </div>
+            <p>Mô phỏng nguyên tử 58e⁻ (Ce⁰ / Ce³⁺ / Ce⁴⁺), buồng chuyển pha tinh thể FCC và phòng thí nghiệm vật liệu đất hiếm.</p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT TÍCH HỢP TOÀN BỘ MÔ HÌNH TƯƠNG TÁC -->
+    <script>
+        /* =========================================================================
+           1. MÔ HÌNH NGUYÊN TỬ CERIUM 2D CANVAS (58 ELECTRONS - Ce0 / Ce3+ / Ce4+)
+           ========================================================================= */
+        const atomCanvas = document.getElementById('atomCanvas');
+        const atomCtx = atomCanvas.getContext('2d');
+
+        let atomRunning = true;
+        let atomSpeed = 1.0;
+        let showOrbitsAndLabels = true;
+        let highlightValence = true;
+        let atomOxState = 'CE0'; // 'CE0', 'CE3', 'CE4'
+        let eject4f1 = 0; // 0..1
+        let eject5d1 = 0; // 0..1
+        let eject6s2 = 0; // 0..1
+        let atomAngleOffset = 0;
+
+        // 6 lớp vỏ của Cerium: K(2), L(8), M(18), N(19: 18 + 1e 4f1), O(9: 8 + 1e 5d1), P(2: 6s2)
+        const shells = [
+            { name: 'K', count: 2,  speed: 0.028, color: '#cbd5e1' },
+            { name: 'L', count: 8,  speed: -0.021, color: '#94a3b8' },
+            { name: 'M', count: 18, speed: 0.016, color: '#64748b' },
+            { name: 'N', count: 19, speed: -0.012, color: '#38bdf8', has4f1: true },
+            { name: 'O', count: 9,  speed: 0.010, color: '#fbbf24', has5d1: true },
+            { name: 'P', count: 2,  speed: 0.015, color: '#fb923c', is6s2: true }
+        ];
+
+        // Tạo các hạt Proton (58) và Neutron (82) đại diện trong hạt nhân ¹⁴⁰Ce
+        const nucleons = [];
+        for (let i = 0; i < 46; i++) {
+            const angle = Math.random() * Math.PI * 2;
+            const dist = Math.random() * 15;
+            nucleons.push({
+                dx: Math.cos(angle) * dist,
+                dy: Math.sin(angle) * dist,
+                isProton: i % 2 === 0,
+                phase: Math.random() * Math.PI * 2
+            });
+        }
+
+        function resizeAtomCanvas() {
+            const rect = atomCanvas.parentElement.getBoundingClientRect();
+            atomCanvas.width = rect.width;
+            atomCanvas.height = rect.height;
+        }
+
+        function setAtomOxState(state) {
+            atomOxState = state;
+
+            const btn0 = document.getElementById('stateCe0Btn');
+            const btn3 = document.getElementById('stateCe3Btn');
+            const btn4 = document.getElementById('stateCe4Btn');
+
+            btn0.className = 'py-2 px-2 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs transition';
+            btn3.className = 'py-2 px-2 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs transition';
+            btn4.className = 'py-2 px-2 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs transition';
+
+            const badge = document.getElementById('atomStateBadge');
+            const liveCount = document.getElementById('liveElectronCountText');
+            const expl = document.getElementById('atomStateExplanation');
+            const nCount = document.getElementById('shellNCount');
+            const oCount = document.getElementById('shellOCount');
+            const pCount = document.getElementById('shellPCount');
+
+            if (state === 'CE0') {
+                btn0.className = 'py-2 px-2 rounded-xl bg-ceamber-400 text-lab-950 font-extrabold text-xs transition';
+                badge.textContent = 'Trạng thái: Trung hòa Ce⁰ (58e⁻ • [Xe] 4f¹ 5d¹ 6s²)';
+                badge.className = 'text-ceamber-300 font-bold';
+                liveCount.textContent = 'Tổng: 58e⁻';
+                nCount.textContent = '19';
+                oCount.textContent = '9';
+                pCount.textContent = '2';
+                expl.innerHTML = `<i class="fa-solid fa-circle-info text-ceamber-400 mr-1"></i>Trạng thái <strong>Ce⁰</strong> có 58e⁻ ([Xe] 4f¹ 5d¹ 6s²). Khi chuyển sang <strong>Ce⁴⁺</strong>, cả 4 electron hóa trị tách ra để lại lõi khí hiếm <strong>[Xe]</strong> bền vững.`;
+            } else if (state === 'CE3') {
+                btn3.className = 'py-2 px-2 rounded-xl bg-cespectral-400 text-lab-950 font-extrabold text-xs transition';
+                badge.textContent = 'Trạng thái: Ion Ce³⁺ (55e⁻ • Tách 6s² + 5d¹, còn 4f¹)';
+                badge.className = 'text-cespectral-300 font-bold';
+                liveCount.textContent = 'Tổng: 55e⁻';
+                nCount.textContent = '19';
+                oCount.textContent = '8';
+                pCount.textContent = '0';
+                expl.innerHTML = `<i class="fa-solid fa-circle-info text-cespectral-400 mr-1"></i>Ion <strong>Ce³⁺</strong> (55e⁻) đã nhường 2e⁻ lớp <strong>6s²</strong> và 1e⁻ <strong>5d¹</strong>, vẫn giữ lại 1 electron ở phân lớp <strong>4f¹</strong>.`;
+            } else if (state === 'CE4') {
+                btn4.className = 'py-2 px-2 rounded-xl bg-cebronze-400 text-lab-950 font-extrabold text-xs transition';
+                badge.textContent = 'Trạng thái: Ion Ce⁴⁺ (54e⁻ • Tách đủ 4e⁻ [Xe])';
+                badge.className = 'text-cebronze-300 font-bold';
+                liveCount.textContent = 'Tổng: 54e⁻';
+                nCount.textContent = '18';
+                oCount.textContent = '8';
+                pCount.textContent = '0';
+                expl.innerHTML = `<i class="fa-solid fa-circle-info text-cebronze-400 mr-1"></i>Ion <strong>Ce⁴⁺</strong> (54e⁻) nhường cả 4 electron (<strong>4f¹ 5d¹ 6s²</strong>), đạt cấu hình bền <strong>[Xe]</strong> và là chất oxi hóa mạnh trong dung dịch.`;
+            }
+        }
+
+        function drawAtom() {
+            const w = atomCanvas.width;
+            const h = atomCanvas.height;
+            const cx = w / 2;
+            const cy = h / 2;
+            const maxRadius = Math.min(w, h) * 0.43;
+            const baseStep = maxRadius / shells.length;
+
+            atomCtx.clearRect(0, 0, w, h);
+
+            // Cập nhật tiến trình tách electron theo trạng thái Ce0 / Ce3+ / Ce4+
+            const target6s2 = (atomOxState === 'CE3' || atomOxState === 'CE4') ? 1 : 0;
+            const target5d1 = (atomOxState === 'CE3' || atomOxState === 'CE4') ? 1 : 0;
+            const target4f1 = (atomOxState === 'CE4') ? 1 : 0;
+
+            eject6s2 += (target6s2 - eject6s2) * 0.08;
+            eject5d1 += (target5d1 - eject5d1) * 0.08;
+            eject4f1 += (target4f1 - eject4f1) * 0.08;
+
+            // Hào quang hạt nhân
+            const nucGrad = atomCtx.createRadialGradient(cx, cy, 2, cx, cy, 42);
+            nucGrad.addColorStop(0, 'rgba(251, 191, 36, 0.52)');
+            nucGrad.addColorStop(0.6, 'rgba(251, 146, 60, 0.18)');
+            nucGrad.addColorStop(1, 'rgba(5, 8, 15, 0)');
+            atomCtx.fillStyle = nucGrad;
+            atomCtx.beginPath();
+            atomCtx.arc(cx, cy, 42, 0, Math.PI * 2);
+            atomCtx.fill();
+
+            // Dao động nhiệt các hạt proton & neutron trong hạt nhân
+            const tSec = performance.now() * 0.005;
+            nucleons.forEach(n => {
+                const vibX = Math.cos(tSec + n.phase) * 1.15;
+                const vibY = Math.sin(tSec * 1.2 + n.phase) * 1.15;
+                atomCtx.fillStyle = n.isProton ? '#fbbf24' : '#cbd5e1';
+                atomCtx.beginPath();
+                atomCtx.arc(cx + n.dx + vibX, cy + n.dy + vibY, 3.6, 0, Math.PI * 2);
+                atomCtx.fill();
+            });
+
+            // Vẽ 6 quỹ đạo & 58 electron
+            shells.forEach((shell, sIdx) => {
+                const r = baseStep * (sIdx + 1.15);
+
+                if (showOrbitsAndLabels) {
+                    atomCtx.beginPath();
+                    atomCtx.arc(cx, cy, r, 0, Math.PI * 2);
+                    if (shell.has4f1 || shell.has5d1 || shell.is6s2) {
+                        atomCtx.strokeStyle = 'rgba(251, 191, 36, 0.35)';
+                        atomCtx.lineWidth = 1.4;
+                        atomCtx.setLineDash(shell.is6s2 ? [5, 5] : []);
+                    } else {
+                        atomCtx.strokeStyle = 'rgba(148, 163, 184, 0.18)';
+                        atomCtx.lineWidth = 1;
+                        atomCtx.setLineDash([]);
+                    }
+                    atomCtx.stroke();
+                    atomCtx.setLineDash([]);
+
+                    // Nhãn lớp vỏ
+                    atomCtx.fillStyle = '#94a3b8';
+                    atomCtx.font = 'bold 11px JetBrains Mono';
+                    atomCtx.textAlign = 'center';
+                    atomCtx.fillText(shell.name, cx, cy - r - 4);
+                }
+
+                for (let i = 0; i < shell.count; i++) {
+                    const angle = (i / shell.count) * Math.PI * 2 + atomAngleOffset * shell.speed * 40;
+
+                    const is4fElectron = shell.has4f1 && (i === shell.count - 1);
+                    const is5dElectron = shell.has5d1 && (i === shell.count - 1);
+                    const is6sElectron = shell.is6s2;
+
+                    let ejectFactor = 0;
+                    let tagLabel = '';
+                    let dotColor = shell.color;
+                    let glowColor = '';
+
+                    if (is4fElectron) {
+                        ejectFactor = eject4f1;
+                        tagLabel = eject4f1 > 0.5 ? '-e⁻' : '4f¹';
+                        dotColor = '#7dd3fc';
+                        glowColor = 'rgba(56, 189, 248, 0.95)';
+                    } else if (is5dElectron) {
+                        ejectFactor = eject5d1;
+                        tagLabel = eject5d1 > 0.5 ? '-e⁻' : '5d¹';
+                        dotColor = '#fef08a';
+                        glowColor = 'rgba(251, 191, 36, 0.95)';
+                    } else if (is6sElectron) {
+                        ejectFactor = eject6s2;
+                        tagLabel = eject6s2 > 0.5 ? '-e⁻' : '6s²';
+                        dotColor = '#fed7aa';
+                        glowColor = 'rgba(251, 146, 60, 0.95)';
+                    }
+
+                    const isValence = is4fElectron || is5dElectron || is6sElectron;
+                    const extraDist = ejectFactor * 115;
+                    const alphaVal = isValence ? Math.max(0.12, 1 - ejectFactor * 0.88) : 1;
+
+                    const ex = cx + Math.cos(angle) * (r + extraDist);
+                    const ey = cy + Math.sin(angle) * (r + extraDist);
+
+                    atomCtx.globalAlpha = alphaVal;
+
+                    if (isValence && highlightValence) {
+                        const glow = atomCtx.createRadialGradient(ex, ey, 1, ex, ey, 15);
+                        glow.addColorStop(0, glowColor);
+                        glow.addColorStop(1, 'rgba(5, 8, 15, 0)');
+                        atomCtx.fillStyle = glow;
+                        atomCtx.beginPath();
+                        atomCtx.arc(ex, ey, 15, 0, Math.PI * 2);
+                        atomCtx.fill();
+
+                        atomCtx.fillStyle = dotColor;
+                        atomCtx.beginPath();
+                        atomCtx.arc(ex, ey, 5.2, 0, Math.PI * 2);
+                        atomCtx.fill();
+
+                        if (showOrbitsAndLabels) {
+                            atomCtx.fillStyle = dotColor;
+                            atomCtx.font = 'bold 10px JetBrains Mono';
+                            atomCtx.fillText(tagLabel, ex + 15, ey - 8);
+                        }
+                    } else {
+                        atomCtx.fillStyle = shell.color;
+                        atomCtx.beginPath();
+                        atomCtx.arc(ex, ey, 3, 0, Math.PI * 2);
+                        atomCtx.fill();
+                    }
+
+                    atomCtx.globalAlpha = 1;
+                }
+            });
+
+            if (atomRunning) {
+                atomAngleOffset += 0.015 * atomSpeed;
+            }
+            requestAnimationFrame(drawAtom);
+        }
+
+        // Sự kiện nút điều khiển mô hình nguyên tử
+        document.getElementById('highlightValenceBtn').addEventListener('click', () => {
+            highlightValence = !highlightValence;
+            document.getElementById('highlightValenceLabel').textContent = highlightValence ? 'Soi e⁻ hóa trị' : 'Bật soi e⁻ hóa trị';
+        });
+
+        document.getElementById('toggleLabelsBtn').addEventListener('click', () => {
+            showOrbitsAndLabels = !showOrbitsAndLabels;
+            document.getElementById('toggleLabelsLabel').textContent = showOrbitsAndLabels ? 'Ẩn nhãn/quỹ đạo' : 'Hiện nhãn/quỹ đạo';
+        });
+
+        document.getElementById('toggleAtomBtn').addEventListener('click', () => {
+            atomRunning = !atomRunning;
+            document.getElementById('toggleAtomText').textContent = atomRunning ? 'Tạm dừng quỹ đạo' : 'Tiếp tục quỹ đạo';
+            document.getElementById('toggleAtomIcon').className = atomRunning ? 'fa-solid fa-pause' : 'fa-solid fa-play';
+        });
+
+        document.getElementById('atomSpeedSlider').addEventListener('input', (e) => {
+            atomSpeed = parseFloat(e.target.value);
+            document.getElementById('atomSpeedVal').textContent = atomSpeed.toFixed(1) + 'x';
+        });
+
+
+        /* =========================================================================
+           2. BUỒNG CHUYỂN PHA NHIỆT ĐỘ (-200°C -> 3800°C, MẠNG FCC)
+           ========================================================================= */
+        const phaseCanvas = document.getElementById('phaseCanvas');
+        const phaseCtx = phaseCanvas.getContext('2d');
+        const tempSlider = document.getElementById('tempSlider');
+        let currentTemp = 25;
+        let phaseParticles = [];
+
+        function initPhaseParticles() {
+            const rect = phaseCanvas.parentElement.getBoundingClientRect();
+            phaseCanvas.width = rect.width;
+            phaseCanvas.height = rect.height;
+
+            phaseParticles = [];
+            const cols = 10;
+            const rows = 5;
+            const spacingX = 28;
+            const spacingY = 25;
+            const startX = (phaseCanvas.width - (cols - 1) * spacingX) / 2;
+            const startY = phaseCanvas.height - 142;
+
+            for (let r = 0; r < rows; r++) {
+                // Xếp lớp kiểu mạng lập phương tâm mặt (FCC)
+                const offset = (r % 2 === 1) ? spacingX * 0.35 : 0;
+                for (let c = 0; c < cols; c++) {
+                    const homeX = startX + c * spacingX + offset - spacingX * 0.15;
+                    const homeY = startY + r * spacingY;
+                    phaseParticles.push({
+                        homeX, homeY,
+                        x: homeX, y: homeY,
+                        vx: (Math.random() - 0.5) * 2.2,
+                        vy: (Math.random() - 0.5) * 2.2
+                    });
+                }
+            }
+        }
+
+        function setTemp(val) {
+            tempSlider.value = val;
+            updateTempUI(val);
+        }
+
+        function updateTempUI(temp) {
+            currentTemp = parseInt(temp);
+            document.getElementById('tempDisplay').textContent = currentTemp;
+            document.getElementById('kelvinDisplay').textContent = Math.round(currentTemp + 273.15);
+
+            const badge = document.getElementById('phaseBadge');
+            const desc = document.getElementById('phaseDescOverlay');
+
+            if (currentTemp < 798) {
+                badge.textContent = currentTemp < -100
+                    ? 'THỂ RẮN LẠNH SÂU (CHUYỂN PHA / THÙ HÌNH)'
+                    : 'THỂ RẮN (MẠNG FCC ÁNH XÁM BẠC)';
+                badge.className = 'px-3 py-1 rounded-full text-xs font-mono font-bold bg-cespectral-500/15 text-cespectral-300 border border-cespectral-400/40';
+                desc.textContent = currentTemp < -100
+                    ? `Ở ${currentTemp}°C, Cerium ở thể rắn lạnh sâu với dao động nhiệt rất nhỏ và có thể xuất hiện biến đổi thù hình đặc trưng của nguyên tố khối f.`
+                    : `Ở ${currentTemp}°C (< 798°C), các nguyên tử Cerium sắp xếp theo mạng tinh thể lập phương tâm mặt (FCC) ánh xám bạc.`;
+            } else if (currentTemp < 3443) {
+                badge.textContent = 'THỂ LỎNG (KIM LOẠI LỎNG)';
+                badge.className = 'px-3 py-1 rounded-full text-xs font-mono font-bold bg-ceamber-500/20 text-ceamber-300 border border-ceamber-400/50';
+                desc.textContent = `Ở ${currentTemp}°C (798°C – 3443°C), mạng tinh thể FCC tan chảy thành chất lỏng kim loại Cerium chuyển động tự do.`;
+            } else {
+                badge.textContent = 'THỂ KHÍ (HƠI CERIUM)';
+                badge.className = 'px-3 py-1 rounded-full text-xs font-mono font-bold bg-cebronze-500/20 text-cebronze-300 border border-cebronze-400/50';
+                desc.textContent = `Ở ${currentTemp}°C (≥ 3443°C), Cerium sôi và hóa hơi, các nguyên tử bay hỗn loạn khắp buồng chứa.`;
+            }
+        }
+
+        function drawPhaseSimulation() {
+            const w = phaseCanvas.width;
+            const h = phaseCanvas.height;
+            phaseCtx.clearRect(0, 0, w, h);
+
+            const isSolid = currentTemp < 798;
+            const isLiquid = currentTemp >= 798 && currentTemp < 3443;
+            const isGas = currentTemp >= 3443;
+
+            if (isLiquid) {
+                const liqGrad = phaseCtx.createLinearGradient(0, h - 115, 0, h);
+                liqGrad.addColorStop(0, 'rgba(251, 191, 36, 0.14)');
+                liqGrad.addColorStop(1, 'rgba(148, 163, 184, 0.42)');
+                phaseCtx.fillStyle = liqGrad;
+                phaseCtx.fillRect(0, h - 110, w, 110);
+            }
+
+            phaseParticles.forEach(p => {
+                if (isSolid) {
+                    const ratio = Math.max(0.05, (currentTemp + 200) / 998);
+                    const vib = 0.25 + ratio * 2.1;
+                    p.x = p.homeX + (Math.random() - 0.5) * vib;
+                    p.y = p.homeY + (Math.random() - 0.5) * vib;
+                } else if (isLiquid) {
+                    const speed = 1.2 + ((currentTemp - 798) / 2645) * 3.0;
+                    p.x += p.vx * speed;
+                    p.y += p.vy * speed;
+
+                    if (p.x < 18 || p.x > w - 18) p.vx *= -1;
+                    if (p.y < h - 105 || p.y > h - 15) p.vy *= -1;
+                    if (p.y < h - 105) p.y = h - 102;
+                } else if (isGas) {
+                    const speed = 4.8;
+                    p.x += p.vx * speed;
+                    p.y += p.vy * speed;
+
+                    if (p.x < 15 || p.x > w - 15) p.vx *= -1;
+                    if (p.y < 15 || p.y > h - 50) p.vy *= -1;
+                }
+
+                // Hạt nguyên tử Cerium ánh xám bạc
+                const grad = phaseCtx.createRadialGradient(p.x - 2, p.y - 2, 1, p.x, p.y, 8);
+                grad.addColorStop(0, '#f8fafc');
+                grad.addColorStop(0.55, '#cbd5e1');
+                grad.addColorStop(1, '#475569');
+
+                phaseCtx.fillStyle = grad;
+                phaseCtx.beginPath();
+                phaseCtx.arc(p.x, p.y, 7.5, 0, Math.PI * 2);
+                phaseCtx.fill();
+            });
+
+            requestAnimationFrame(drawPhaseSimulation);
+        }
+
+        tempSlider.addEventListener('input', (e) => updateTempUI(e.target.value));
+
+
+        /* =========================================================================
+           3. PHÒNG THÍ NGHIỆM 3 CHẾ ĐỘ ĐẶC TRƯNG CỦA CERIUM
+           ========================================================================= */
+        const ceLabCanvas = document.getElementById('ceLabCanvas');
+        const ceLabCtx = ceLabCanvas.getContext('2d');
+
+        let ceLabMode = 1; // 1: Đá lửa Ferrocerium, 2: Xúc tác CeO2 <-> Ce2O3, 3: Đánh bóng & chắn UV
+
+        // Trạng thái Chế độ 1 (Tia lửa ma sát đá lửa Ferrocerium)
+        let sparkParticles = [];
+        let strikerFlash = 0;
+
+        // Trạng thái Chế độ 2 (Xúc tác thuận nghịch CeO2 <-> Ce2O3)
+        let isOxidizedCeO2 = true; // true: CeO2 (+4, vàng nhạt/trắng ngà), false: Ce2O3 (+3, xám/lục nhạt)
+        let redoxTransition = 1; // 1: CeO2, 0: Ce2O3
+        let oxMolecules = [];
+
+        // Trạng thái Chế độ 3 (Đánh bóng kính bằng CeO2 & Thủy tinh chắn UV)
+        let polishProgress = 0.25; // 0..1 (độ nhẵn bóng bề mặt kính)
+        let isPolishing = false;
+        let blockUvWithCe = true;
+
+        function resizeCeLabCanvas() {
+            const rect = ceLabCanvas.parentElement.getBoundingClientRect();
+            ceLabCanvas.width = rect.width;
+            ceLabCanvas.height = rect.height;
+        }
+
+        function selectCeLabMode(mode) {
+            ceLabMode = mode;
+
+            [1, 2, 3].forEach(idx => {
+                const btn = document.getElementById(`labBtn${idx}`);
+                if (idx === mode) {
+                    btn.className = 'py-3 px-4 rounded-xl bg-ceamber-400 text-lab-950 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-ceamber-500/20';
+                } else {
+                    btn.className = 'py-3 px-4 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2';
+                }
+            });
+
+            const sub = document.getElementById('ceLabSubtitle');
+            const eq = document.getElementById('ceLabEquation');
+            const status = document.getElementById('ceLabStatus');
+            const subStatus = document.getElementById('ceLabSubStatus');
+            const actions = document.getElementById('ceLabActions');
+            const expl = document.getElementById('ceLabExplanation');
+
+            if (mode === 1) {
+                sub.textContent = 'TÍNH PYROPHORIC CỦA HỢP KIM FERROCERIUM (Ce / Fe)';
+                eq.innerHTML = `<span class="text-cebronze-300">Ma sát cơ học (cạo/quẹt)</span> → <span class="text-ceamber-300">Mảnh vụn Ce nóng đỏ</span> + <span class="text-sky-300">O₂</span> → <span class="text-amber-200">Chùm tia lửa nhiệt độ cao</span>`;
+                status.textContent = 'Sẵn sàng quẹt đá lửa Ferrocerium';
+                status.className = 'text-ceamber-300 font-bold';
+                subStatus.textContent = 'Nhấn nút quẹt để tạo tia lửa ma sát nhiệt độ cao.';
+
+                actions.innerHTML = `
+                    <button onclick="strikeFerrocerium()" class="px-6 py-3 rounded-xl bg-gradient-to-r from-ceamber-400 to-cebronze-500 hover:from-ceamber-300 hover:to-cebronze-400 text-lab-950 font-extrabold text-xs sm:text-sm shadow-lg transition flex items-center gap-2">
+                        <i class="fa-solid fa-bolt"></i> Quẹt đá lửa tạo tia lửa!
+                    </button>
+                    <button onclick="clearSparks()" class="px-4 py-3 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-600 font-semibold text-xs sm:text-sm transition">
+                        Làm sạch
+                    </button>
+                `;
+
+                expl.innerHTML = `<strong class="text-cebronze-300"><i class="fa-solid fa-circle-info mr-1"></i>Giải thích tính pyrophoric:</strong> Khi cọ xát mạnh hợp kim <strong>Ferrocerium</strong> (thường chứa Cerium, Lanthanum, các đất hiếm khác và sắt) với thép nhám, các hạt nhỏ li ti bị tách ra có nhiệt độ bốc cháy thấp và oxi hóa cực nhanh trong không khí, giải phóng chùm tia lửa sáng rực đủ để mồi khí gas hoặc bùi nhùi trong dụng cụ sinh lửa khẩn cấp.`;
+            } else if (mode === 2) {
+                sub.textContent = 'KHẢ NĂNG LƯU TRỮ & GIẢI PHÓNG OXY THUẬN NGHỊCH CỦA CERIUM OXIDE';
+                eq.innerHTML = `<span class="text-ceamber-300">2CeO₂ (Ce⁴⁺, vàng nhạt/ngà)</span> <span class="text-cespectral-300 mx-2">⇄</span> <span class="text-emerald-300">Ce₂O₃ (Ce³⁺)</span> + <span class="text-sky-300">½O₂</span>`;
+                status.textContent = isOxidizedCeO2 ? 'Đang ở pha CeO₂ (Trạng thái oxi hóa +4)' : 'Đang ở pha Ce₂O₃ (Trạng thái oxi hóa +3)';
+                status.className = isOxidizedCeO2 ? 'text-ceamber-300 font-bold' : 'text-emerald-300 font-bold';
+                subStatus.textContent = 'Chuyển đổi giữa môi trường giàu oxy và khử khí thải / lò tự làm sạch.';
+
+                actions.innerHTML = `
+                    <button onclick="setRedoxPhase(true)" class="px-5 py-2.5 rounded-xl bg-ceamber-400 hover:bg-ceamber-300 text-lab-950 font-extrabold text-xs sm:text-sm transition flex items-center gap-2">
+                        <i class="fa-solid fa-wind"></i> Môi trường Oxi hóa → CeO₂ (+4)
+                    </button>
+                    <button onclick="setRedoxPhase(false)" class="px-5 py-2.5 rounded-xl bg-cespectral-500 hover:bg-cespectral-400 text-lab-950 font-extrabold text-xs sm:text-sm transition flex items-center gap-2">
+                        <i class="fa-solid fa-fire-flame-simple"></i> Môi trường Khử (CO/NHiệt) → Ce₂O₃ (+3)
+                    </button>
+                `;
+
+                expl.innerHTML = `<strong class="text-ceamber-300"><i class="fa-solid fa-arrows-rotate mr-1"></i>Cơ chế xúc tác & tự làm sạch:</strong> Trong bộ xử lý khí thải ô tô hoặc bề mặt xúc tác lò tự làm sạch, khi thiếu oxy (môi trường khử), <strong>CeO₂</strong> nhường oxy chuyển sang <strong>Ce₂O₃</strong> để oxi hóa các khí độc/cặn bẩn; khi dư oxy trở lại, <strong>Ce₂O₃</strong> hấp thụ oxy tái tạo <strong>CeO₂</strong>.`;
+            } else if (mode === 3) {
+                sub.textContent = 'ĐÁNH BÓNG KÍNH QUANG HỌC BẰNG BỘT CeO₂ & THỦY TINH CHẮN TIA UV';
+                eq.innerHTML = `<span class="text-ceamber-300">Bột mài CeO₂ (Ceria)</span> → <span class="text-white">Bề mặt kính siêu nhẵn</span> & <span class="text-cespectral-300">Thủy tinh pha Ce hấp thụ UV</span>`;
+                status.textContent = blockUvWithCe ? 'Kính pha Ce: Chặn tia UV hiệu quả & đang đánh bóng CeO₂' : 'Kính thường: Tia UV truyền xuyên qua kính';
+                status.className = 'text-cespectral-300 font-bold';
+                subStatus.textContent = `Độ nhẵn bóng bề mặt: ${Math.round(polishProgress * 100)}%`;
+
+                actions.innerHTML = `
+                    <button onclick="runCeriaPolishing()" class="px-5 py-2.5 rounded-xl bg-ceamber-400 hover:bg-ceamber-300 text-lab-950 font-extrabold text-xs sm:text-sm transition flex items-center gap-2">
+                        <i class="fa-solid fa-sparkles"></i> Đánh bóng kính bằng CeO₂
+                    </button>
+                    <button onclick="toggleUvShield()" class="px-5 py-2.5 rounded-xl bg-cespectral-500/20 hover:bg-cespectral-500/30 text-cespectral-300 border border-cespectral-400/50 font-bold text-xs sm:text-sm transition flex items-center gap-2">
+                        <i class="fa-solid fa-shield"></i> <span id="uvBtnLabel">${blockUvWithCe ? 'Chuyển sang Kính thường' : 'Bật Thủy tinh chắn UV (Ce)'}</span>
+                    </button>
+                `;
+
+                expl.innerHTML = `<strong class="text-cespectral-300"><i class="fa-solid fa-gem mr-1"></i>Quang học chính xác:</strong> Bột <strong>CeO₂</strong> kết hợp tác dụng cơ học vi mô và tương tác hóa học bề mặt giúp đánh bóng kính quang học đạt độ phẳng cao. Ngoài ra, ion Cerium trong thủy tinh hấp thụ tia tử ngoại (UV), bảo vệ vật liệu và hạn chế đổi màu do bức xạ.`;
+            }
+        }
+
+        // Hàm Chế độ 1: Quẹt đá lửa Ferrocerium
+        function strikeFerrocerium() {
+            strikerFlash = 1.0;
+            const cx = ceLabCanvas.width * 0.5;
+            const cy = ceLabCanvas.height * 0.52;
+
+            for (let i = 0; i < 110; i++) {
+                const angle = -Math.PI * 0.85 + Math.random() * Math.PI * 0.75;
+                const speed = 3 + Math.random() * 9.5;
+                sparkParticles.push({
+                    x: cx + (Math.random() - 0.5) * 20,
+                    y: cy + (Math.random() - 0.5) * 14,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed - 1.5,
+                    life: 1.0,
+                    decay: 0.014 + Math.random() * 0.018,
+                    size: 2 + Math.random() * 3.5,
+                    color: Math.random() > 0.3 ? '#fbbf24' : '#fb923c'
+                });
+            }
+
+            document.getElementById('ceLabStatus').textContent = 'Tia lửa Ferrocerium bùng phát!';
+            document.getElementById('ceLabStatus').className = 'text-cebronze-300 font-bold';
+            document.getElementById('ceLabSubStatus').textContent = 'Các mảnh vụn Ce nóng sáng bốc cháy nhanh trong không khí.';
+        }
+
+        function clearSparks() {
+            sparkParticles = [];
+            strikerFlash = 0;
+        }
+
+        // Hàm Chế độ 2: Chuyển đổi trạng thái CeO2 / Ce2O3
+        function setRedoxPhase(oxidized) {
+            isOxidizedCeO2 = oxidized;
+            const status = document.getElementById('ceLabStatus');
+            const sub = document.getElementById('ceLabSubStatus');
+
+            if (oxidized) {
+                status.textContent = 'Đang chuyển sang CeO₂ (Trạng thái oxi hóa +4)';
+                status.className = 'text-ceamber-300 font-bold';
+                sub.textContent = 'Bề mặt hấp thụ oxy (O₂) tái tạo Xeri(IV) oxit (CeO₂).';
+                for (let i = 0; i < 24; i++) {
+                    oxMolecules.push({
+                        x: Math.random() * ceLabCanvas.width,
+                        y: Math.random() * ceLabCanvas.height,
+                        tx: ceLabCanvas.width / 2 + (Math.random() - 0.5) * 110,
+                        ty: ceLabCanvas.height / 2 + (Math.random() - 0.5) * 60,
+                        toBlock: true
+                    });
+                }
+            } else {
+                status.textContent = 'Đang chuyển sang Ce₂O₃ (Trạng thái oxi hóa +3)';
+                status.className = 'text-emerald-300 font-bold';
+                sub.textContent = 'CeO₂ giải phóng oxy tham gia phản ứng oxi hóa chất khử.';
+                for (let i = 0; i < 24; i++) {
+                    oxMolecules.push({
+                        x: ceLabCanvas.width / 2 + (Math.random() - 0.5) * 90,
+                        y: ceLabCanvas.height / 2 + (Math.random() - 0.5) * 50,
+                        tx: Math.random() * ceLabCanvas.width,
+                        ty: -20,
+                        toBlock: false
+                    });
+                }
+            }
+        }
+
+        // Hàm Chế độ 3: Đánh bóng & Chắn UV
+        function runCeriaPolishing() {
+            isPolishing = true;
+            polishProgress = Math.min(1, polishProgress + 0.35);
+            document.getElementById('ceLabSubStatus').textContent = `Độ nhẵn bóng bề mặt: ${Math.round(polishProgress * 100)}% (Bột mài CeO₂ mịn)`;
+            setTimeout(() => { isPolishing = false; }, 1200);
+        }
+
+        function toggleUvShield() {
+            blockUvWithCe = !blockUvWithCe;
+            const lbl = document.getElementById('uvBtnLabel');
+            const status = document.getElementById('ceLabStatus');
+            if (lbl) {
+                lbl.textContent = blockUvWithCe ? 'Chuyển sang Kính thường' : 'Bật Thủy tinh chắn UV (Ce)';
+            }
+            if (ceLabMode === 3) {
+                status.textContent = blockUvWithCe
+                    ? 'Kính pha Ce: Chặn tia UV hiệu quả & đang đánh bóng CeO₂'
+                    : 'Kính thường: Tia UV truyền xuyên qua kính';
+            }
+        }
+
+        // Vòng lặp vẽ chính của Phòng thí nghiệm Cerium 3 chế độ
+        function drawCeLab() {
+            const w = ceLabCanvas.width;
+            const h = ceLabCanvas.height;
+            ceLabCtx.clearRect(0, 0, w, h);
+
+            if (ceLabMode === 1) {
+                // --- CHẾ ĐỘ 1: ĐÁ LỬA FERROCERIUM & TIA LỬA MA SÁT ---
+                const cx = w * 0.5;
+                const cy = h * 0.52;
+
+                if (strikerFlash > 0) {
+                    const fg = ceLabCtx.createRadialGradient(cx, cy, 4, cx, cy, 130);
+                    fg.addColorStop(0, `rgba(255, 251, 235, ${strikerFlash * 0.85})`);
+                    fg.addColorStop(0.5, `rgba(251, 191, 36, ${strikerFlash * 0.35})`);
+                    fg.addColorStop(1, 'rgba(5, 8, 15, 0)');
+                    ceLabCtx.fillStyle = fg;
+                    ceLabCtx.beginPath();
+                    ceLabCtx.arc(cx, cy, 130, 0, Math.PI * 2);
+                    ceLabCtx.fill();
+                    strikerFlash = Math.max(0, strikerFlash - 0.04);
+                }
+
+                // Thanh đá lửa Ferrocerium
+                ceLabCtx.fillStyle = '#94a3b8';
+                ceLabCtx.beginPath();
+                ceLabCtx.roundRect(cx - 85, cy - 12, 170, 24, 8);
+                ceLabCtx.fill();
+
+                ceLabCtx.fillStyle = '#05080f';
+                ceLabCtx.font = 'bold 11px JetBrains Mono';
+                ceLabCtx.textAlign = 'center';
+                ceLabCtx.fillText('FERROCERIUM (Ce/Fe)', cx, cy + 4);
+
+                // Cập nhật & vẽ chùm tia lửa
+                for (let i = sparkParticles.length - 1; i >= 0; i--) {
+                    const p = sparkParticles[i];
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    p.vy += 0.22; // Trọng lực
+                    p.life -= p.decay;
+
+                    if (p.life <= 0) {
+                        sparkParticles.splice(i, 1);
+                        continue;
+                    }
+
+                    ceLabCtx.globalAlpha = p.life;
+                    ceLabCtx.fillStyle = p.color;
+                    ceLabCtx.beginPath();
+                    ceLabCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                    ceLabCtx.fill();
+                    ceLabCtx.globalAlpha = 1;
+                }
+
+            } else if (ceLabMode === 2) {
+                // --- CHẾ ĐỘ 2: XÚC TÁC CeO2 <-> Ce2O3 ---
+                const cx = w * 0.5;
+                const cy = h * 0.52;
+                const targetRedox = isOxidizedCeO2 ? 1 : 0;
+                redoxTransition += (targetRedox - redoxTransition) * 0.05;
+
+                // Khối xúc tác Cerium oxide ở giữa
+                const blockW = 190;
+                const blockH = 95;
+                const grad = ceLabCtx.createLinearGradient(cx - blockW / 2, cy - blockH / 2, cx + blockW / 2, cy + blockH / 2);
+                if (redoxTransition > 0.5) {
+                    // CeO2 màu vàng nhạt / trắng ngà
+                    grad.addColorStop(0, '#fef3c7');
+                    grad.addColorStop(1, '#fcd34d');
+                } else {
+                    // Ce2O3 chuyển sắc lục/xám nhạt khi khử
+                    grad.addColorStop(0, '#a7f3d0');
+                    grad.addColorStop(1, '#34d399');
+                }
+
+                ceLabCtx.fillStyle = grad;
+                ceLabCtx.beginPath();
+                ceLabCtx.roundRect(cx - blockW / 2, cy - blockH / 2, blockW, blockH, 16);
+                ceLabCtx.fill();
+
+                ceLabCtx.fillStyle = '#05080f';
+                ceLabCtx.font = 'bold 18px JetBrains Mono';
+                ceLabCtx.textAlign = 'center';
+                ceLabCtx.fillText(redoxTransition > 0.5 ? 'CeO₂ (+4)' : 'Ce₂O₃ (+3)', cx, cy - 4);
+
+                ceLabCtx.font = '11px JetBrains Mono';
+                ceLabCtx.fillText(redoxTransition > 0.5 ? 'Xeri(IV) Oxit • Giàu oxy' : 'Xeri(III) Oxit • Nhả oxy', cx, cy + 18);
+
+                // Phân tử Oxy (O2) di chuyển
+                for (let i = oxMolecules.length - 1; i >= 0; i--) {
+                    const m = oxMolecules[i];
+                    m.x += (m.tx - m.x) * 0.06;
+                    m.y += (m.ty - m.y) * 0.06;
+
+                    ceLabCtx.fillStyle = '#38bdf8';
+                    ceLabCtx.beginPath();
+                    ceLabCtx.arc(m.x, m.y, 6, 0, Math.PI * 2);
+                    ceLabCtx.fill();
+
+                    ceLabCtx.fillStyle = '#e0f2fe';
+                    ceLabCtx.font = 'bold 9px JetBrains Mono';
+                    ceLabCtx.fillText('O₂', m.x, m.y - 9);
+
+                    if (Math.hypot(m.tx - m.x, m.ty - m.y) < 12) {
+                        oxMolecules.splice(i, 1);
+                    }
+                }
+
+            } else if (ceLabMode === 3) {
+                // --- CHẾ ĐỘ 3: ĐÁNH BÓNG KÍNH (CeO2) & THỦY TINH CHẮN UV ---
+                const glassX = w * 0.52;
+                const cy = h * 0.52;
+                const glassH = 180;
+                const glassW = 22;
+
+                // Nguồn sáng UV (tím/xanh tím) chiếu từ bên trái
+                const uvYs = [cy - 50, cy, cy + 50];
+                uvYs.forEach(y => {
+                    ceLabCtx.strokeStyle = '#a855f7';
+                    ceLabCtx.lineWidth = 2.5;
+                    ceLabCtx.beginPath();
+                    ceLabCtx.moveTo(45, y);
+                    ceLabCtx.lineTo(glassX, y);
+                    ceLabCtx.stroke();
+
+                    if (blockUvWithCe) {
+                        // Thủy tinh pha Cerium hấp thụ / phản xạ chặn tia UV
+                        ceLabCtx.fillStyle = '#c084fc';
+                        ceLabCtx.beginPath();
+                        ceLabCtx.arc(glassX - 2, y, 4.5, 0, Math.PI * 2);
+                        ceLabCtx.fill();
+                    } else {
+                        // Kính thường cho tia UV đi xuyên qua
+                        ceLabCtx.strokeStyle = 'rgba(168, 85, 247, 0.55)';
+                        ceLabCtx.setLineDash([5, 4]);
+                        ceLabCtx.beginPath();
+                        ceLabCtx.moveTo(glassX + glassW, y);
+                        ceLabCtx.lineTo(w - 45, y);
+                        ceLabCtx.stroke();
+                        ceLabCtx.setLineDash([]);
+                    }
+                });
+
+                // Tấm kính quang học
+                ceLabCtx.fillStyle = blockUvWithCe ? 'rgba(251, 191, 36, 0.25)' : 'rgba(148, 163, 184, 0.25)';
+                ceLabCtx.strokeStyle = blockUvWithCe ? '#fbbf24' : '#94a3b8';
+                ceLabCtx.lineWidth = 2;
+                ceLabCtx.beginPath();
+                ceLabCtx.roundRect(glassX, cy - glassH / 2, glassW, glassH, 6);
+                ceLabCtx.fill();
+                ceLabCtx.stroke();
+
+                // Hiệu ứng độ bóng (nhẵn hơn khi polishProgress tăng)
+                if (isPolishing) {
+                    ceLabCtx.fillStyle = 'rgba(254, 243, 199, 0.75)';
+                    ceLabCtx.font = 'bold 12px JetBrains Mono';
+                    ceLabCtx.textAlign = 'center';
+                    ceLabCtx.fillText('Đang mài bóng CeO₂...', glassX + glassW / 2, cy - glassH / 2 - 14);
+                }
+
+                const shineAlpha = 0.2 + polishProgress * 0.75;
+                ceLabCtx.strokeStyle = `rgba(255, 255, 255, ${shineAlpha})`;
+                ceLabCtx.lineWidth = 3;
+                ceLabCtx.beginPath();
+                ceLabCtx.moveTo(glassX + 5, cy - glassH / 2 + 12);
+                ceLabCtx.lineTo(glassX + 5, cy + glassH / 2 - 12);
+                ceLabCtx.stroke();
+            }
+
+            requestAnimationFrame(drawCeLab);
+        }
+
+
+        /* =========================================================================
+           KHỞI CHẠY TẤT CẢ MÔ HÌNH KHI TẢI XONG TRANG
+           ========================================================================= */
+        window.addEventListener('resize', () => {
+            resizeAtomCanvas();
+            initPhaseParticles();
+            resizeCeLabCanvas();
+        });
+
+        window.onload = function () {
+            resizeAtomCanvas();
+            setAtomOxState('CE0');
+            drawAtom();
+
+            initPhaseParticles();
+            updateTempUI(25);
+            drawPhaseSimulation();
+
+            resizeCeLabCanvas();
+            selectCeLabMode(1);
+            drawCeLab();
+        };
+    </script>
+</body>
+</html>
